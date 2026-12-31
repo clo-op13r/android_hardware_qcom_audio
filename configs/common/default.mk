@@ -1,4 +1,4 @@
-AUDIO_HAL_DIR := hardware/qcom-caf/sm8750/audio/primary-hal
+AUDIO_HAL_DIR := vendor/qcom/opensource/audio-hal/primary-hal
 
 # This configuration is used when audio runs in stub/QMAA mode using AIDL Hals.
 
